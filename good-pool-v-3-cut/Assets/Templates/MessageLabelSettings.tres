@@ -1,0 +1,10 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://gkq3wunf4abv"]
+
+[ext_resource type="FontFile" uid="uid://d063uy6c1lonl" path="res://Assets/Templates/Font/dagger-display.otf" id="1_xe8j8"]
+
+[resource]
+font = ExtResource("1_xe8j8")
+font_size = 49
+outline_size = 3
+outline_color = Color(0, 1, 0.1764706, 1)
+shadow_color = Color(0, 0, 0, 1)

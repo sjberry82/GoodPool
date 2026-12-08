@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://beqda46s777fv"]
+
+[ext_resource type="Environment" uid="uid://b1eg5jro4abrt" path="res://Assets/Templates/Enviroment.tres" id="1_2edto"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" unique_id=1100910292]
+environment = ExtResource("1_2edto")

@@ -1,0 +1,21 @@
+[gd_resource type="Environment" format=3 uid="uid://b1eg5jro4abrt"]
+
+[ext_resource type="Texture2D" uid="uid://4js4exqphd3f" path="res://Assets/Textures/HdrSkySunset007_HDR_4K.exr" id="1_cwxes"]
+
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_qi4f1"]
+panorama = ExtResource("1_cwxes")
+filter = false
+
+[sub_resource type="Sky" id="Sky_y5whd"]
+sky_material = SubResource("PanoramaSkyMaterial_qi4f1")
+
+[resource]
+background_mode = 2
+background_energy_multiplier = 0.22
+sky = SubResource("Sky_y5whd")
+sky_custom_fov = 39.2
+sky_rotation = Vector3(0.3525565, 3.1415927, 0)
+ambient_light_source = 1
+reflected_light_source = 2
+tonemap_mode = 1
+adjustment_enabled = true

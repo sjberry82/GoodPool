@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://b5u6dt425w1a3"]
+
+[ext_resource type="Script" uid="uid://cxut5skmkepmg" path="res://Scripts/ui.gd" id="1_fyqef"]
+[ext_resource type="LabelSettings" uid="uid://gkq3wunf4abv" path="res://Assets/Templates/MessageLabelSettings.tres" id="2_2246s"]
+[ext_resource type="LabelSettings" uid="uid://chhfl2jmxr4ot" path="res://Assets/Templates/UILabelSettings.tres" id="2_nf4gj"]
+[ext_resource type="StyleBox" uid="uid://dk6wmwcxqkiv6" path="res://Assets/Templates/MessageStyleBoxSettings.tres" id="2_q7pk6"]
+[ext_resource type="Texture2D" uid="uid://ccr2leo4eiml" path="res://Assets/Textures/bar_red_long.png" id="5_q7pk6"]
+
+[node name="UI" type="Node" unique_id=1157076705]
+script = ExtResource("1_fyqef")
+
+[node name="Message" type="Label" parent="." unique_id=134667296]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -59.0
+offset_right = 423.0
+offset_bottom = 59.0
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = ExtResource("2_q7pk6")
+text = "GET READY!"
+label_settings = ExtResource("2_2246s")
+vertical_alignment = 1
+
+[node name="PowerLabel" type="Label" parent="." unique_id=165175972]
+texture_filter = 1
+custom_minimum_size = Vector2(400, 50)
+custom_maximum_size = Vector2(400, 50)
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -50.0
+offset_right = 400.0
+grow_vertical = 0
+size_flags_vertical = 0
+text = "SHOT POWER"
+label_settings = ExtResource("2_nf4gj")
+
+[node name="PowerBar" type="TextureProgressBar" parent="." unique_id=1302109288]
+texture_filter = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 347.0
+offset_top = -11.0
+offset_right = 381.46997
+offset_bottom = 607.66003
+grow_vertical = 0
+rotation = -1.5707964
+size_flags_horizontal = 4
+size_flags_vertical = 4
+fill_mode = 2
+texture_progress = ExtResource("5_q7pk6")
+
+[node name="BallLabel" type="Label" parent="." unique_id=151032302]
+custom_minimum_size = Vector2(300, 50)
+custom_maximum_size = Vector2(300, 50)
+offset_left = 413.0
+offset_top = 670.0
+offset_right = 713.0
+offset_bottom = 720.0
+size_flags_horizontal = 4
+label_settings = ExtResource("2_nf4gj")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Shots" type="Label" parent="." unique_id=869767869]
+custom_maximum_size = Vector2(300, 50)
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -261.0
+offset_top = -50.0
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 4
+text = "SHOTS 0"
+label_settings = ExtResource("2_nf4gj")
+uppercase = true

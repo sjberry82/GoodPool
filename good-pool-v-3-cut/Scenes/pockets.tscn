@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dmfneeq2xj32g"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_kcs3t"]
+height = 0.0126953125
+radius = 0.023925781
+
+[node name="Pockets" type="Node3D" unique_id=102314508]
+transform = Transform3D(2.125, 0, 0, 0, 2.125, 0, 0, 0, 2.125, 0, 0, 0)
+
+[node name="Pocket2" type="Area3D" parent="." unique_id=1611493442]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5632418, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pocket2" unique_id=495364771]
+shape = SubResource("CylinderShape3D_kcs3t")
+debug_color = Color(0.05490196, 0.6509804, 0, 1)
+
+[node name="Pocket3" type="Area3D" parent="." unique_id=477183374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019493759, 0, -0.51858985)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pocket3" unique_id=1858759657]
+shape = SubResource("CylinderShape3D_kcs3t")
+debug_color = Color(0.05490196, 0.6509804, 0, 1)
+
+[node name="Pocket4" type="Area3D" parent="." unique_id=114859810]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5393501, 0, -0.51885587)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pocket4" unique_id=1333683553]
+shape = SubResource("CylinderShape3D_kcs3t")
+debug_color = Color(0.05490196, 0.6509804, 0, 1)
+
+[node name="Pocket5" type="Area3D" parent="." unique_id=63429894]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019668102, 0, 0.5188156)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pocket5" unique_id=1663451210]
+shape = SubResource("CylinderShape3D_kcs3t")
+debug_color = Color(0.05490196, 0.6509804, 0, 1)
+
+[node name="Pocket6" type="Area3D" parent="." unique_id=1701458326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.53876543, 0, 0.5184589)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pocket6" unique_id=974672238]
+shape = SubResource("CylinderShape3D_kcs3t")
+debug_color = Color(0.05490196, 0.6509804, 0, 1)
+
+[node name="Pocket" type="Area3D" parent="." unique_id=1326837853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0047745407, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Pocket" unique_id=1160907156]
+shape = SubResource("CylinderShape3D_kcs3t")
+debug_color = Color(0.05490196, 0.6509804, 0, 1)
